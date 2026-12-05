@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Geezmo's Supply — wear your identity. Koleksi kaos dan totebag dengan gaya minimalis.">
+<title>Geezmo's Supply | Katalog Produk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S4NFG07E9G"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-S4NFG07E9G');</script>
+
+<style>
+/* Catalog-only layout */
+.catalog-page{padding-top:clamp(36px,7vw,88px);padding-bottom:clamp(48px,8vw,100px);}
+.catalog-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,.42fr);align-items:end;gap:28px;padding:clamp(28px,5vw,64px) 0 34px;border-bottom:1px solid var(--line,#777);}
+.catalog-index,.catalog-toolbar,.catalog-tag,.catalog-foot,.catalog-endnote>span{font-size:10px;letter-spacing:.16em;font-weight:700;}
+.catalog-title h1{font-size:clamp(52px,10vw,132px);line-height:.83;letter-spacing:-.075em;margin:22px 0 25px;font-weight:800;}
+.catalog-title h1 em{font-style:normal;-webkit-text-stroke:1px currentColor;color:transparent;}
+.catalog-title p{max-width:460px;line-height:1.7;font-size:clamp(14px,1.4vw,17px);}
+.catalog-stamp{justify-self:end;width:clamp(150px,20vw,260px);aspect-ratio:1;border:1px solid currentColor;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-10deg);font-weight:800;letter-spacing:.13em;text-align:center;position:relative;}
+.catalog-stamp:before,.catalog-stamp:after{content:"";position:absolute;inset:12px;border:1px solid currentColor;border-radius:50%;opacity:.35}.catalog-stamp:after{inset:25px}.catalog-stamp span{font-size:clamp(12px,1.5vw,18px);line-height:1.3}.catalog-stamp b{font-size:clamp(24px,4vw,48px);margin-top:8px;}
+.catalog-toolbar{display:flex;justify-content:space-between;gap:12px;padding:18px 0;border-bottom:1px solid var(--line,#777);}
+.catalog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,28px);padding-top:28px;}
+.catalog-card{min-width:0;animation:catalogRise .7s both;}.catalog-card:nth-child(2){animation-delay:.12s}.catalog-card:nth-child(3){animation-delay:.24s}
+.catalog-photo{position:relative;overflow:hidden;aspect-ratio:4/5;background:#ececec;color:#111;isolation:isolate;}
+.catalog-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.16),transparent 24%,transparent 70%,rgba(0,0,0,.18));pointer-events:none;}
+.catalog-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .6s;}
+.catalog-card:hover .catalog-photo img{transform:scale(1.055);filter:contrast(1.08);}
+.catalog-tag{position:absolute;z-index:1;left:14px;top:14px;background:#fff;color:#111;padding:8px 10px;}
+.catalog-view{position:absolute;z-index:1;right:14px;bottom:14px;color:#fff;font-size:10px;font-weight:700;letter-spacing:.14em;}
+.catalog-info{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:17px 0 14px;border-bottom:1px solid var(--line,#777);}
+.catalog-info h2{font-size:clamp(15px,1.55vw,21px);line-height:1.2;margin:0 0 7px;}
+.catalog-info p{margin:0;font-size:12px;opacity:.7;}
+.catalog-info strong{font-size:13px;white-space:nowrap;}
+.catalog-foot{display:flex;justify-content:space-between;gap:10px;padding-top:12px;font-size:9px;opacity:.7;}
+.catalog-endnote{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:clamp(45px,7vw,90px);padding:20px 0;border-top:1px solid var(--line,#777);border-bottom:1px solid var(--line,#777);}
+.catalog-endnote p{font-size:clamp(16px,2vw,24px);font-weight:800;margin:0;letter-spacing:-.03em;}
+@keyframes catalogRise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.catalog-hero{grid-template-columns:minmax(0,1fr) 100px;gap:14px;padding-top:30px}.catalog-stamp{width:100px}.catalog-title h1{font-size:clamp(48px,12vw,78px)}.catalog-title p{font-size:13px}.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.catalog-info{display:block}.catalog-info strong{display:block;margin-top:10px}.catalog-toolbar{font-size:9px}.catalog-endnote{flex-wrap:wrap}.catalog-endnote p{order:3;flex-basis:100%}}
+@media(max-width:420px){.catalog-hero{grid-template-columns:minmax(0,1fr) 76px}.catalog-stamp{width:76px}.catalog-stamp span{font-size:10px}.catalog-stamp b{font-size:21px}.catalog-title h1{font-size:clamp(42px,12vw,56px)}.catalog-toolbar{letter-spacing:.08em}.catalog-grid{gap:20px 10px}.catalog-tag{left:8px;top:8px;font-size:8px;padding:6px}.catalog-info h2{font-size:14px}.catalog-info p{font-size:11px}.catalog-info strong{font-size:12px}.catalog-foot{font-size:8px}}
+@media(prefers-reduced-motion:reduce){.catalog-card{animation:none}.catalog-photo img{transition:none}}
+</style>
+
+</head><body data-page="catalog">
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div><button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas">↑</button>
+<div class="image-lightbox" id="imageLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Pratinjau foto produk"><button class="lightbox-close" id="lightboxClose" type="button" aria-label="Tutup pratinjau">×</button><img id="lightboxImage" src="" alt="Pratinjau produk"><p id="lightboxCaption"></p></div>
+<header class="header">
+<a class="brand" href="index.html"><img src="logo-geezmo.png" alt="Logo Geezmo's Supply" class="brand-logo"><span>GEEZMO'S<small>SUPPLY</small></span></a>
+<button class="menu" id="menu" aria-label="Buka navigasi">☰</button>
+
+<nav id="nav"><a href="index.html" data-nav="home">Beranda</a><a href="tentang.html" data-nav="about">Tentang Kami</a><a href="produk.html" data-nav="products">Produk</a><a href="detail-produk.html" data-nav="detail">Detail Produk</a><a href="kontak.html" data-nav="contact">Kontak</a></nav>
+</header>
+
+<main>
+<section class="section catalog-page">
+  <div class="kicker">GEEZMO'S SUPPLY — PRODUCT ARCHIVE / 2026</div>
+  <div class="catalog-hero">
+    <div class="catalog-title"><span class="catalog-index">GS / CATALOG 001</span><h1>GEEZMO'S<br><em>COLLECTION.</em></h1><p>Koleksi pilihan Geezmo's Supply. Temukan item yang paling cocok dengan gaya sehari-harimu.</p></div>
+    <div class="catalog-stamp" aria-hidden="true"><span>WEAR<br>YOUR<br>IDENTITY</span><b>GS®</b></div>
+  </div>
+  <div class="catalog-toolbar"><span>01—03 / PRODUCT SELECTION</span><span>APPAREL & ACCESSORIES</span></div>
+  <div class="catalog-grid">
+    <article class="catalog-card">
+      <div class="catalog-photo photo-one"><span class="catalog-tag">01 / APPAREL</span><img src="produk-kaos-putih.jpg" alt="Kaos putih Geezmo's Supply" loading="lazy"><span class="catalog-view">COLLECTION 01</span></div>
+      <div class="catalog-info"><div><h2>Geezmo Graphic Tee</h2><p>White / Graphic Edition</p></div><strong>Rp129.000</strong></div>
+      <div class="catalog-foot"><span>TEE / EVERYDAY UNIFORM</span><span>01</span></div>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-photo photo-two"><span class="catalog-tag">02 / ACCESSORY</span><img src="produk-tote-bag.jpg" alt="Tote bag hitam Geezmo's Supply" loading="lazy"><span class="catalog-view">COLLECTION 02</span></div>
+      <div class="catalog-info"><div><h2>Geezmo Tote Bag</h2><p>Black / Daily Carry</p></div><strong>Rp79.000</strong></div>
+      <div class="catalog-foot"><span>UTILITY / DAILY ESSENTIAL</span><span>02</span></div>
+    </article>
+    <article class="catalog-card">
+      <div class="catalog-photo photo-three"><span class="catalog-tag">03 / APPAREL</span><img src="produk-kaos-hitam.jpg" alt="Kaos hitam Geezmo's Supply" loading="lazy"><span class="catalog-view">COLLECTION 03</span></div>
+      <div class="catalog-info"><div><h2>Geezmo Basic Tee</h2><p>Black / Minimal Edition</p></div><strong>Rp129.000</strong></div>
+      <div class="catalog-foot"><span>TEE / MINIMAL GRAPHIC</span><span>03</span></div>
+    </article>
+  </div>
+  <div class="catalog-endnote"><span>GEEZMO'S SUPPLY</span><p>Less noise. More identity.</p><span>END OF SELECTION — 2026</span></div>
+</section>
+</main><footer><a class="brand" href="index.html"><img src="logo-geezmo.png" alt="Logo Geezmo's Supply" class="brand-logo footer-brand-logo"><span>GEEZMO'S<small>SUPPLY</small></span></a><p>© 2026 Geezmo's Supply. All rights reserved.</p><a href="index.html">Kembali ke beranda ↑</a></footer><script src="script.js"></script></body></html>
